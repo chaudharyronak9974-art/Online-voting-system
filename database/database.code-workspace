@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../dist"
+		},
+		{
+			"path": "../images"
+		},
+		{
+			"path": "../includes"
+		},
+		{
+			"path": "../plugins"
+		},
+		{
+			"path": "../tcpdf"
+		},
+		{
+			"path": "../admin"
+		},
+		{
+			"path": "../bower_components"
+		}
+	]
+}
